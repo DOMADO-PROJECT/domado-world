@@ -31,12 +31,10 @@ DOMADO 게임 화면의 픽셀 원화는 [Cute Fantasy by Kenmi](https://kenmi-a
 
 원본 음원 파일은 이 저장소에 포함하지 않습니다.<br>
 
-| 게임 용도 | 곡·저작자 | 라이선스 |
-| --- | --- | --- |
-| 시작 화면 | `Where Time Stands Still` · Juhani Junkala | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
-| 마을 | `Childhood Friends` · Juhani Junkala | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
-| 전투 | `Encounter With The Witches` · Juhani Junkala | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
-| 포트폴리오 | `Minimal Techno Ambient` · Musinova | [Pixabay Content License](https://pixabay.com/service/license-summary/) |
+- 시작 화면: Juhani Junkala, `Where Time Stands Still`, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- 마을: Juhani Junkala, `Childhood Friends`, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- 전투: Juhani Junkala, `Encounter With The Witches`, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- 포트폴리오: Musinova, `Minimal Techno Ambient`, [Pixabay Content License](https://pixabay.com/service/license-summary/)
 
 Juhani Junkala의 원본 출처는 저자가 배포한 JRPG Music Pack의 `INFO.txt`와 [juhanijunkala.com](https://juhanijunkala.com/)입니다.<br>
 Musinova 곡은 [Pixabay 공식 곡 페이지](https://pixabay.com/music/ambient-minimal-techno-ambient-483372/)에서 확인했습니다.<br>
