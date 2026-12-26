@@ -7,7 +7,7 @@ DOMADO의 제품 기획, 정보 구조, 월드 구성, 상호작용·게임 시�
 파일을 열람할 수 있다는 사실이 복제·재배포·상업 이용을 허가한다는 뜻은 아닙니다.<br>
 <br>
 
-## 픽셀 아트
+## ▎픽셀 아트
 
 DOMADO 게임 화면의 픽셀 원화는 [Cute Fantasy by Kenmi](https://kenmi-art.itch.io/cute-fantasy-rpg)를 구매해 해당 라이선스 범위에서 사용했습니다.<br>
 <br>
@@ -16,17 +16,18 @@ DOMADO 게임 화면의 픽셀 원화는 [Cute Fantasy by Kenmi](https://kenmi-a
 픽셀 원화를 모두 직접 그리지는 않았습니다.<br>
 <br>
 
-`assets/readme/`에는 완성된 게임 화면을 평면화·축소한 이미지, 소개용 일러스트, 구조·기술 도식을 담았습니다.<br>
-히어로에는 공개된 마을 화면을 참고해 imagegen으로 만든 24방향 픽셀 일러스트 중 22방향을 순서대로 재생합니다.<br>
-회전용 일러스트는 `domado-world-turntable.webp`, 정적 참고 이미지는 `domado-world-diorama.webp`입니다.<br>
-실제 화면을 보여 주는 보조 데모는 평면 캡처를 사용하고 구조·기술 도식은 텍스트와 도형으로 구성했습니다.<br>
-어느 SVG에도 원본 스프라이트나 타일셋을 담지 않습니다.<br>
+`assets/`에는 완성된 게임 화면을 평면으로 찍어 줄인 이미지, 소개용 일러스트, 설계 그림을 담았습니다.<br>
+표지(`assets/cover/`)는 공개된 마을 화면을 참고해 imagegen으로 만든 24방향 픽셀 일러스트 중 22방향을 순서대로 보여 줍니다.<br>
+멈춰 있을 때는 같은 마을의 정면을 담은 정적 참고 이미지를 보여 줍니다.<br>
+장면(`assets/scenes/`)은 실제 화면을 찍어 모은 것입니다.<br>
+설계 그림(`assets/diagrams/`)은 실제 화면에서 자른 조각과 텍스트, 도형으로 구성했습니다.<br>
+어느 그림에도 원본 스프라이트나 타일셋 파일을 담지 않습니다.<br>
 <br>
 
 이 이미지와 문서를 공개한다고 해서 원본 자산의 추출·재배포까지 허가하는 것은 아닙니다.<br>
 <br>
 
-## 배경음악
+## ▎배경음악
 
 원본 음원 파일은 이 저장소에 포함하지 않습니다.<br>
 
@@ -46,7 +47,7 @@ Musinova 곡은 [Pixabay 공식 곡 페이지](https://pixabay.com/music/ambient
 음악을 직접 작곡하지는 않았습니다.<br>
 <br>
 
-## 효과음
+## ▎효과음
 
 외부 샘플은 모두 CC0 1.0 출처를 확인한 뒤 효과음에 사용했습니다.<br>
 UI blip과 포트폴리오 전환음 일부는 Web Audio oscillator로 코드에서 합성했습니다.<br>
@@ -64,6 +65,16 @@ UI blip과 포트폴리오 전환음 일부는 Web Audio oscillator로 코드에
 박건호의 작업 범위는 출처와 이용 범위 확인, 음원 선별, 구간 편집·재인코딩, 지형·행동별 매핑, Web Audio buffer 재사용과 BGM 수명 주기 설계입니다.<br>
 <br>
 
-## 문의
+## ▎글꼴
+
+게임 화면과 이 저장소의 그림에 쓴 글꼴은 [SIL Open Font License 1.1](https://openfontlicense.org)을 따릅니다.<br>
+
+- 본문과 제목: [Galmuri](https://github.com/quiple/galmuri) · © 2019–2025 Lee Minseo
+- 작은 영어 글자: [Silkscreen](https://github.com/googlefonts/silkscreen) · © 2001 The Silkscreen Project Authors
+
+첫 화면에서는 필요한 글자만 남긴 파일을 만들어 씁니다.<br>
+<br>
+
+## ▎문의
 
 권리 관련 문의: [dopaking777@gmail.com](mailto:dopaking777@gmail.com)
