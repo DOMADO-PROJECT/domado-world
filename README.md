@@ -52,6 +52,12 @@
 
 <h1 align="center"> 🍅 마을에 오면 이렇게 둘러봐요.</h1>
 
+<p align="center">길드에서 풍차까지, 영상으로 먼저 둘러보세요.</p>
+
+https://github.com/user-attachments/assets/77175571-7395-488a-91dc-3592e427e378
+
+<br>
+
 <p align="center">처음 온 방문자가 되어, 마을에 흩어진 기록을 하나씩 찾아보세요.</p>
 
 <br>
